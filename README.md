@@ -110,7 +110,7 @@ pip call. For a server set up by huri-modules' `install.sh`:
 
 ```sh
 cd huri-modules && source .huri-local/env.sh      # the server's virtualenv
-python -m pip install /path/to/huri-module-example /path/to/huri-module-example/events
+python -m pip install /path/to/example /path/to/example/events
 python -m pip list | grep '^huri-core '           # unchanged: the server's version
 ```
 
